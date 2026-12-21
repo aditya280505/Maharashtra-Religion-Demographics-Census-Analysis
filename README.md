@@ -112,5 +112,5 @@ Open `dashboard/Maharashtra_Religion_Demographics.pbix` in [Power BI Desktop](ht
 🎓 B.Tech, Computer Science Engineering (Artificial Intelligence & Analytics)<br>
 📍 Pune, Maharashtra, India
 
-<a href="mailto:borgaonkaraditya1@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-10233F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email borgaonkaraditya1@gmail.com"></a>
+<a href="mailto:borgaonkaraditya1@gmail.com"><img src="https://img.shields.io/badge/Email-borgaonkaraditya1%40gmail.com-10233F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email borgaonkaraditya1@gmail.com"></a>
 <a href="https://github.com/aditya280505"><img src="https://img.shields.io/badge/GitHub-aditya280505-10233F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub aditya280505"></a>
