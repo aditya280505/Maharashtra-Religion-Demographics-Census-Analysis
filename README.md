@@ -1,154 +1,154 @@
 <div align="center">
 
-# 📊 Maharashtra Census Analytics Dashboard
+# Maharashtra Census Analytics Dashboard
 
-### Religion Demographics & Population Trends | 2001–2011
+**Population growth, urbanisation and religion demographics, 2001–2011**
 
-An interactive Power BI project exploring Maharashtra's population growth, rural–urban distribution, and religion-wise demographic trends.
+An interactive Power BI report built on Census of India data.
 
-<br>
+![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-Measures-0F172A?style=flat-square)
+![Python](https://img.shields.io/badge/Python-Jupyter-3776AB?style=flat-square&logo=python&logoColor=white)
+![Data](https://img.shields.io/badge/Data-Census%202001%20%7C%202011-2563EB?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Completed-16A34A?style=flat-square)
 
-![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)
-![Census](https://img.shields.io/badge/Data-Census%202001--2011-2563EB?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Completed-16A34A?style=for-the-badge)
-
-<br>
-
-**[📂 View Repository](https://github.com/aditya280505/Maharashtra-Religion-Demographics-Census-Analysis)** · **[📸 Explore Screenshots](#-dashboard-preview)** · **[📈 Key Findings](#-key-findings)**
+[Overview](#overview) •
+[Key Findings](#key-findings) •
+[Dashboard](#dashboard-preview) •
+[Getting Started](#getting-started) •
+[Author](#author)
 
 </div>
 
 ---
 
-## 📌 About the Project
+## Overview
 
-The **Maharashtra Census Analytics Dashboard** analyzes Census data from 2001 and 2011 to understand how the state's population and demographic composition changed over a decade.
+This project examines how Maharashtra's population changed between the 2001 and 2011 Censuses. It turns census datasets into a three-page Power BI report with KPI cards, comparative charts and demographic breakdowns.
 
-Built using **Microsoft Power BI**, the project transforms census datasets into visual insights through KPI cards, comparative charts, and demographic analysis.
+### Questions this project answers
 
-### 🎯 Project Objectives
-
-* 📈 Analyze population growth between 2001 and 2011.
-* 🏙️ Compare rural and urban population trends.
-* 👥 Explore religion-wise population distribution.
-* 🔍 Examine changes in religion-wise population share.
-* 📊 Present demographic insights through interactive visualizations.
+- How much did the state's population grow over the decade?
+- Did urban or rural areas contribute more to that growth?
+- How is the population distributed across religious communities?
+- How did each community's share change between 2001 and 2011?
 
 ---
 
-## 📊 Dashboard Preview
+## Key Findings
 
-### 01 — Maharashtra Overview
+| Indicator | 2001 | 2011 | Change | Growth |
+| :--- | ---: | ---: | ---: | ---: |
+| **Total population** | 96,878,627 | 112,374,333 | +15,495,706 | 15.99% |
+| **Rural population** | 55,777,647 | 61,556,074 | +5,778,427 | 10.36% |
+| **Urban population** | 41,100,980 | 50,818,259 | +9,717,279 | 23.64% |
+| **Urban share** | 42.43% | 45.22% | +2.79 pts | — |
 
-A high-level view of population growth, total population, and rural–urban distribution.
+### Highlights
 
-<div align="center">
-  <img src="screenshots/maharashtra_overview.png" alt="Maharashtra Overview Dashboard" width="100%">
-</div>
+- **Growth was urban-led.** Urban areas accounted for about **62.7%** of the total population increase.
+- **Urban growth outpaced rural growth.** The urban population grew at more than twice the rural rate (23.64% vs 10.36%).
+- **The state became more urban.** The urban share rose from 42.43% to 45.22%.
 
-### 02 — Religion Analysis
-
-Explore religion-wise population distribution and compare demographic statistics between 2001 and 2011.
-
-<div align="center">
-  <img src="screenshots/religion_analysis.png" alt="Religion Analysis Dashboard" width="100%">
-</div>
-
-### 03 — Demographic Insights
-
-Understand population shifts, rural–urban changes, and changes in religion-wise population share.
-
-<div align="center">
-  <img src="screenshots/demographic_insights.png" alt="Demographic Insights Dashboard" width="100%">
-</div>
+<sub>Source: Census of India, 2001 and 2011.</sub>
 
 ---
 
-## 📈 Key Findings
+## Dashboard Preview
 
-| 📌 Metric                     |   📊 Result |
-| :---------------------------- | ----------: |
-| Maharashtra Population — 2001 |  96,878,627 |
-| Maharashtra Population — 2011 | 112,374,333 |
-| Total Population Increase     |  15,495,706 |
-| Population Growth — 2001–2011 |      15.99% |
-| Rural Population — 2011       |  61,556,074 |
-| Urban Population — 2011       |  50,818,259 |
-| Increase in Urban Population  |   9,717,279 |
+### 1. Maharashtra Overview
 
-> **Key Insight:** Maharashtra's population increased by approximately **15.50 million** between 2001 and 2011. The urban population increased by approximately **9.72 million** during the same period.
+Total population, decadal growth and the rural–urban split.
 
-*Source: Maharashtra Census data for 2001 and 2011.*
+<img src="screenshots/maharashtra_overview.png" alt="Maharashtra overview dashboard" width="100%">
 
----
+### 2. Religion Analysis
 
-## 🛠️ Tech Stack
+Religion-wise population distribution, compared across 2001 and 2011.
 
-| Technology                    | Purpose                                         |
-| :---------------------------- | :---------------------------------------------- |
-| **Microsoft Power BI**        | Dashboard design and data visualization         |
-| **Power Query**               | Data cleaning and transformation                |
-| **DAX**                       | Measures and calculations                       |
-| **CSV**                       | Structured census datasets                      |
-| **Python / Jupyter Notebook** | Data analysis, where included in the repository |
+<img src="screenshots/religion_analysis.png" alt="Religion analysis dashboard" width="100%">
+
+### 3. Demographic Insights
+
+Rural–urban shifts and changes in religion-wise population share.
+
+<img src="screenshots/demographic_insights.png" alt="Demographic insights dashboard" width="100%">
 
 ---
 
-## 📂 Repository Structure
+## Tech Stack
+
+| Tool | Purpose |
+| :--- | :--- |
+| **Power BI Desktop** | Report design and visualisation |
+| **Power Query** | Data cleaning and transformation |
+| **DAX** | Calculated measures and KPIs |
+| **Python (Jupyter)** | Census comparison and analysis |
+| **CSV** | Structured data storage |
+
+---
+
+## Repository Structure
 
 ```text
 Maharashtra-Religion-Demographics-Census-Analysis/
-│
+├── dashboard/
+│   └── Maharashtra_Religion_Demographics.pbix
 ├── data/
 │   ├── census_2001_cleaned.csv
 │   ├── census_2011_cleaned.csv
 │   ├── maharashtra_population_comparison.csv
 │   └── religion_comparison_2001_2011.csv
-│
+├── docs/
+│   └── data_dictionary.md
 ├── notebooks/
 │   └── 03_census_comparison.ipynb
-│
 ├── screenshots/
 │   ├── maharashtra_overview.png
 │   ├── religion_analysis.png
 │   └── demographic_insights.png
-│
-├── dashboard/
-│   └── Maharashtra_Religion_Demographics.pbix
-│
-├── docs/
-│   └── data_dictionary.md
-│
 └── README.md
 ```
 
-*Note: Ensure the folder and file names above match the actual contents of your repository.*
+---
+
+## Getting Started
+
+**Prerequisite:** [Power BI Desktop](https://www.microsoft.com/en-us/power-platform/products/power-bi/desktop) (Windows)
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/aditya280505/Maharashtra-Religion-Demographics-Census-Analysis.git
+   ```
+
+2. Open `dashboard/Maharashtra_Religion_Demographics.pbix` in Power BI Desktop.
+3. Browse the report pages and use the filters to explore the data.
+
+> **Note:** GitHub cannot render `.pbix` files. Use the screenshots above for a quick preview.
 
 ---
 
-## 🚀 How to Explore the Dashboard
+## Scope and Limitations
 
-1. **Preview:** View the three dashboard screenshots above.
-2. **Download:** Find the `.pbix` file in the repository.
-3. **Open:** Launch the file using Microsoft Power BI Desktop.
-4. **Explore:** Interact with the report pages, charts, and available filters.
-
-> 💡 **Note:** GitHub does not render Power BI `.pbix` files as interactive dashboards. Download the file and open it in Power BI Desktop.
+- The analysis compares two points in time (2001 and 2011), so it does not show year-by-year changes.
+- The figures describe the population as recorded then and should not be read as current estimates.
+- The report is descriptive. It shows what changed, not why.
 
 ---
 
-## 👨‍💻 Author
+## Author
+
+**Aditya Pravin Borgaonkar**<br>
+B.Tech, Computer Science Engineering (Artificial Intelligence & Analytics)<br>
+Pune, Maharashtra, India
+
+[![GitHub](https://img.shields.io/badge/GitHub-aditya280505-181717?style=flat-square&logo=github)](https://github.com/aditya280505)
+
+---
 
 <div align="center">
 
-### Aditya Pravin Borgaonkar
-
-**B.Tech — Computer Science Engineering**
-Artificial Intelligence & Analytics | Pune, Maharashtra, India
-
-[![GitHub](https://img.shields.io/badge/GitHub-aditya280505-181717?style=for-the-badge\&logo=github)](https://github.com/aditya280505)
+If you found this project useful, consider giving it a ⭐
 
 </div>
-
----
-
