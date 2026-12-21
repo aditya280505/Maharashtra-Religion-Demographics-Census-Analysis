@@ -84,24 +84,12 @@ Rural–urban shifts and changes in religion-wise population share.
 
 ```text
 Maharashtra-Religion-Demographics-Census-Analysis/
-├── asssets/
-│   ├── banner.svg
-│   └── growth.svg
-├── dashboard/
-│   └── Maharashtra_Religion_Demographics.pbix
-├── data/
-│   ├── census_2001_cleaned.csv
-│   ├── census_2011_cleaned.csv
-│   ├── maharashtra_population_comparison.csv
-│   └── religion_comparison_2001_2011.csv
-├── docs/
-│   └── data_dictionary.md
-├── notebooks/
-│   └── 03_census_comparison.ipynb
-├── screenshots/
-│   ├── maharashtra_overview.png
-│   ├── religion_analysis.png
-│   └── demographic_insights.png
+├── asssets/          # README banner and chart
+├── dashboard/        # Power BI report (.pbix)
+├── data/             # Cleaned census and comparison files (CSV)
+├── docs/             # Data dictionary
+├── notebooks/        # Census comparison notebook
+├── screenshots/      # Dashboard previews
 └── README.md
 ```
 
@@ -109,43 +97,47 @@ Maharashtra-Religion-Demographics-Census-Analysis/
 
 ## Getting Started
 
-**Prerequisite:** [Power BI Desktop](https://www.microsoft.com/en-us/power-platform/products/power-bi/desktop) (Windows)
+**Requirement:** [Power BI Desktop](https://www.microsoft.com/en-us/power-platform/products/power-bi/desktop) (Windows)
 
-1. Clone the repository:
+**1. Clone the repository**
 
-   ```bash
-   git clone https://github.com/aditya280505/Maharashtra-Religion-Demographics-Census-Analysis.git
-   ```
+```bash
+git clone https://github.com/aditya280505/Maharashtra-Religion-Demographics-Census-Analysis.git
+```
 
-2. Open `dashboard/Maharashtra_Religion_Demographics.pbix` in Power BI Desktop.
-3. Browse the report pages and use the filters to explore the data.
+**2. Open the report**
 
-> **Note:** GitHub cannot render `.pbix` files. Use the screenshots above for a quick preview.
+Open `dashboard/Maharashtra_Religion_Demographics.pbix` in Power BI Desktop.
+
+**3. Explore**
+
+Browse the report pages and use the filters to explore the data.
+
+> [!NOTE]
+> GitHub cannot display `.pbix` files. See [Dashboard Preview](#dashboard-preview) for a quick look.
 
 ---
 
 ## Scope and Limitations
 
-- The analysis compares two points in time (2001 and 2011), so it does not show year-by-year changes.
-- The figures describe the population as recorded then and should not be read as current estimates.
-- The report is descriptive. It shows what changed, not why.
+| Area | What to keep in mind |
+| :--- | :--- |
+| **Time period** | Compares 2001 and 2011 only, with no year-by-year trend |
+| **Currency** | Figures reflect the census years, not today's population |
+| **Interpretation** | Shows what changed, not why it changed |
 
 ---
 
 ## Author
 
-**Aditya Pravin Borgaonkar**<br>
+<div align="center">
+
+### Aditya Pravin Borgaonkar
+
 B.Tech, Computer Science Engineering (Artificial Intelligence & Analytics)<br>
 Pune, Maharashtra, India
 
-📧 [borgaonkaraditya1@gmail.com](mailto:borgaonkaraditya1@gmail.com)
-
-[![GitHub](https://img.shields.io/badge/GitHub-aditya280505-181717?style=flat-square&logo=github)](https://github.com/aditya280505)
-
----
-
-<div align="center">
-
-If you found this project useful, consider giving it a ⭐
+<a href="mailto:borgaonkaraditya1@gmail.com"><img src="https://img.shields.io/badge/Email-borgaonkaraditya1%40gmail.com-10233F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email borgaonkaraditya1@gmail.com"></a>
+<a href="https://github.com/aditya280505"><img src="https://img.shields.io/badge/GitHub-aditya280505-10233F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub aditya280505"></a>
 
 </div>
