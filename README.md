@@ -97,47 +97,20 @@ Maharashtra-Religion-Demographics-Census-Analysis/
 
 ## Getting Started
 
-**Requirement:** [Power BI Desktop](https://www.microsoft.com/en-us/power-platform/products/power-bi/desktop) (Windows)
-
-**1. Clone the repository**
-
 ```bash
 git clone https://github.com/aditya280505/Maharashtra-Religion-Demographics-Census-Analysis.git
 ```
 
-**2. Open the report**
-
-Open `dashboard/Maharashtra_Religion_Demographics.pbix` in Power BI Desktop.
-
-**3. Explore**
-
-Browse the report pages and use the filters to explore the data.
-
-> [!NOTE]
-> GitHub cannot display `.pbix` files. See [Dashboard Preview](#dashboard-preview) for a quick look.
-
----
-
-## Scope and Limitations
-
-| Area | What to keep in mind |
-| :--- | :--- |
-| **Time period** | Compares 2001 and 2011 only, with no year-by-year trend |
-| **Currency** | Figures reflect the census years, not today's population |
-| **Interpretation** | Shows what changed, not why it changed |
+Open `dashboard/Maharashtra_Religion_Demographics.pbix` in [Power BI Desktop](https://www.microsoft.com/en-us/power-platform/products/power-bi/desktop) (Windows).
 
 ---
 
 ## Author
 
-<div align="center">
-
 ### Aditya Pravin Borgaonkar
 
-B.Tech, Computer Science Engineering (Artificial Intelligence & Analytics)<br>
-Pune, Maharashtra, India
+🎓 B.Tech, Computer Science Engineering (Artificial Intelligence & Analytics)<br>
+📍 Pune, Maharashtra, India
 
-<a href="mailto:borgaonkaraditya1@gmail.com"><img src="https://img.shields.io/badge/Email-borgaonkaraditya1%40gmail.com-10233F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email borgaonkaraditya1@gmail.com"></a>
+<a href="mailto:borgaonkaraditya1@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-10233F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email borgaonkaraditya1@gmail.com"></a>
 <a href="https://github.com/aditya280505"><img src="https://img.shields.io/badge/GitHub-aditya280505-10233F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub aditya280505"></a>
-
-</div>
