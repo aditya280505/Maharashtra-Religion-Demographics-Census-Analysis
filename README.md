@@ -1,10 +1,6 @@
 <div align="center">
 
-# Maharashtra Census Analytics Dashboard
-
-**Population growth, urbanisation and religion demographics, 2001–2011**
-
-An interactive Power BI report built on Census of India data.
+<img src="asssets/banner.svg" alt="Maharashtra Census Analytics Dashboard, 2001–2011" width="100%">
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 ![DAX](https://img.shields.io/badge/DAX-Measures-0F172A?style=flat-square)
@@ -44,6 +40,8 @@ This project examines how Maharashtra's population changed between the 2001 and 
 | **Urban population** | 41,100,980 | 50,818,259 | +9,717,279 | 23.64% |
 | **Urban share** | 42.43% | 45.22% | +2.79 pts | — |
 
+<img src="asssets/growth.svg" alt="Animated chart of rural and urban population, 2001 and 2011" width="100%">
+
 ### Highlights
 
 - **Growth was urban-led.** Urban areas accounted for about **62.7%** of the total population increase.
@@ -51,6 +49,15 @@ This project examines how Maharashtra's population changed between the 2001 and 
 - **The state became more urban.** The urban share rose from 42.43% to 45.22%.
 
 <sub>Source: Census of India, 2001 and 2011.</sub>
+
+---
+
+## How the Project Works
+
+```mermaid
+flowchart LR
+    A[Census data<br>2001 and 2011] --> B[Cleaning] --> C[Comparison] --> D[Power BI dashboard]
+```
 
 ---
 
