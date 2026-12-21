@@ -2,22 +2,11 @@
 
 <img src="asssets/banner.svg" alt="Maharashtra Census Analytics Dashboard, 2001–2011" width="100%">
 
-<table>
-<tr>
-<th>Dashboard</th><th>Calculations</th><th>Analysis</th><th>Data</th><th>Status</th>
-</tr>
-<tr>
-<td align="center">Power BI</td><td align="center">DAX</td><td align="center">Python, Jupyter</td><td align="center">Census 2001 and 2011</td><td align="center">✅ Completed</td>
-</tr>
-</table>
-
-<br>
-
 <a href="#overview"><img src="https://img.shields.io/badge/Overview-10233F?style=for-the-badge" alt="Overview"></a>
 <a href="#key-findings"><img src="https://img.shields.io/badge/Key%20Findings-10233F?style=for-the-badge" alt="Key Findings"></a>
 <a href="#dashboard-preview"><img src="https://img.shields.io/badge/Dashboard-10233F?style=for-the-badge" alt="Dashboard"></a>
 <a href="#getting-started"><img src="https://img.shields.io/badge/Getting%20Started-10233F?style=for-the-badge" alt="Getting Started"></a>
-<a href="#contact"><img src="https://img.shields.io/badge/Contact-10233F?style=for-the-badge" alt="Contact"></a>
+<a href="#author"><img src="https://img.shields.io/badge/Contact-10233F?style=for-the-badge" alt="Contact"></a>
 
 </div>
 
@@ -54,15 +43,6 @@ This project examines how Maharashtra's population changed between the 2001 and 
 - **The state became more urban.** The urban share rose from 42.43% to 45.22%.
 
 <sub>Source: Census of India, 2001 and 2011.</sub>
-
----
-
-## How the Project Works
-
-```mermaid
-flowchart LR
-    A[Census data<br>2001 and 2011] --> B[Cleaning] --> C[Comparison] --> D[Power BI dashboard]
-```
 
 ---
 
@@ -104,6 +84,9 @@ Rural–urban shifts and changes in religion-wise population share.
 
 ```text
 Maharashtra-Religion-Demographics-Census-Analysis/
+├── asssets/
+│   ├── banner.svg
+│   └── growth.svg
 ├── dashboard/
 │   └── Maharashtra_Religion_Demographics.pbix
 ├── data/
@@ -155,12 +138,14 @@ Maharashtra-Religion-Demographics-Census-Analysis/
 B.Tech, Computer Science Engineering (Artificial Intelligence & Analytics)<br>
 Pune, Maharashtra, India
 
+📧 [borgaonkaraditya1@gmail.com](mailto:borgaonkaraditya1@gmail.com)
+
 [![GitHub](https://img.shields.io/badge/GitHub-aditya280505-181717?style=flat-square&logo=github)](https://github.com/aditya280505)
 
 ---
 
-## Contact
+<div align="center">
 
-📧 **Email:** [borgaonkaraditya1@gmail.com](mailto:borgaonkaraditya1@gmail.com)
+If you found this project useful, consider giving it a ⭐
 
----
+</div>
