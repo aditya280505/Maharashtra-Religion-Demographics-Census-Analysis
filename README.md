@@ -2,17 +2,22 @@
 
 <img src="asssets/banner.svg" alt="Maharashtra Census Analytics Dashboard, 2001–2011" width="100%">
 
-![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![DAX](https://img.shields.io/badge/DAX-Measures-0F172A?style=flat-square)
-![Python](https://img.shields.io/badge/Python-Jupyter-3776AB?style=flat-square&logo=python&logoColor=white)
-![Data](https://img.shields.io/badge/Data-Census%202001%20%7C%202011-2563EB?style=flat-square)
-![Status](https://img.shields.io/badge/Status-Completed-16A34A?style=flat-square)
+<table>
+<tr>
+<th>Dashboard</th><th>Calculations</th><th>Analysis</th><th>Data</th><th>Status</th>
+</tr>
+<tr>
+<td align="center">Power BI</td><td align="center">DAX</td><td align="center">Python, Jupyter</td><td align="center">Census 2001 and 2011</td><td align="center">✅ Completed</td>
+</tr>
+</table>
 
-[Overview](#overview) •
-[Key Findings](#key-findings) •
-[Dashboard](#dashboard-preview) •
-[Getting Started](#getting-started) •
-[Author](#author)
+<br>
+
+<a href="#overview"><img src="https://img.shields.io/badge/Overview-10233F?style=for-the-badge" alt="Overview"></a>
+<a href="#key-findings"><img src="https://img.shields.io/badge/Key%20Findings-10233F?style=for-the-badge" alt="Key Findings"></a>
+<a href="#dashboard-preview"><img src="https://img.shields.io/badge/Dashboard-10233F?style=for-the-badge" alt="Dashboard"></a>
+<a href="#getting-started"><img src="https://img.shields.io/badge/Getting%20Started-10233F?style=for-the-badge" alt="Getting Started"></a>
+<a href="#contact"><img src="https://img.shields.io/badge/Contact-10233F?style=for-the-badge" alt="Contact"></a>
 
 </div>
 
@@ -154,4 +159,8 @@ Pune, Maharashtra, India
 
 ---
 
+## Contact
 
+📧 **Email:** [borgaonkaraditya1@gmail.com](mailto:borgaonkaraditya1@gmail.com)
+
+---
