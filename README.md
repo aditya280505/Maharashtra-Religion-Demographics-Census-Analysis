@@ -107,12 +107,11 @@ Open `dashboard/Maharashtra_Religion_Demographics.pbix` in [Power BI Desktop](ht
 
 ## Author
 
-### Aditya Pravin Borgaonkar
+**Aditya Pravin Borgaonkar**<br>
+B.Tech in Computer Science Engineering (Artificial Intelligence & Analytics)<br>
+Pune, Maharashtra, India
 
-🎓 B.Tech, Computer Science Engineering (Artificial Intelligence & Analytics)<br>
-📍 Pune, Maharashtra, India
-
-📧 [borgaonkaraditya1@gmail.com](mailto:borgaonkaraditya1@gmail.com)
-
-
-<a href="https://github.com/aditya280505"><img src="https://img.shields.io/badge/GitHub-aditya280505-10233F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub aditya280505"></a>
+| Contact | |
+| :--- | :--- |
+| **Email** | [borgaonkaraditya1@gmail.com](mailto:borgaonkaraditya1@gmail.com) |
+| **GitHub** | [github.com/aditya280505](https://github.com/aditya280505) |
